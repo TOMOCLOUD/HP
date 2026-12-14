@@ -113,8 +113,8 @@ export const newsItems: NewsItem[] = [
     tagKey: 'plain',
     tag: TAG.talk,
     title: {
-      ja: 'ジェトロ千葉・千葉市・千葉大学主催のウェビナー「Born Global Startup Seminar ―起業前から考えるグローバル市場への挑戦―」（11月27日、オンライン）に小川良磨CEOが登壇します。',
-      en: 'CEO Ryoma Ogawa will speak at the webinar "Born Global Startup Seminar: Taking on Global Markets from Before Founding" (November 27, online), co-hosted by JETRO Chiba, Chiba City, and Chiba University.',
+      ja: 'ジェトロ千葉・千葉市・千葉大学主催のウェビナー「Born Global Startup Seminar ―起業前から考えるグローバル市場への挑戦―」（11月27日、オンライン）に小川良磨CEOが登壇しました。',
+      en: 'CEO Ryoma Ogawa spoke at the webinar "Born Global Startup Seminar: Taking on Global Markets from Before Founding" (November 27, online), co-hosted by JETRO Chiba, Chiba City, and Chiba University.',
     },
     url: 'https://www.jetro.go.jp/events/chb/00d661e2c701ece5.html',
   },
@@ -123,8 +123,8 @@ export const newsItems: NewsItem[] = [
     tagKey: 'plain',
     tag: TAG.exhibit,
     title: {
-      ja: 'BioJapan 2026（10月7日〜9日、パシフィコ横浜）の千葉大学ブースに出展します。',
-      en: 'TOMOCLOUD will exhibit at the Chiba University booth at BioJapan 2026 (October 7–9, Pacifico Yokohama).',
+      ja: 'BioJapan 2026（10月7日〜9日、パシフィコ横浜）の千葉大学ブースに出展しました。',
+      en: 'TOMOCLOUD exhibited at the Chiba University booth at BioJapan 2026 (October 7–9, Pacifico Yokohama).',
     },
     url: 'https://jcd-expo.jp/jp/',
   },
