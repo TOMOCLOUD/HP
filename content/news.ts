@@ -71,6 +71,20 @@ const RESEARCH = { ja: '研究実績', en: 'Research record' };
 /** 新しい順。並びが崩れても表示側で date 降順に直す */
 export const newsItems: NewsItem[] = [
   {
+    date: '2026-12-11',
+    tagKey: 'adoption',
+    tag: TAG.selected,
+    title: {
+      ja: '「MedTech ROUND 2026」に採択され、アルケア株式会社とのペアリングが成立しました。',
+      en: 'TOMOCLOUD was selected for MedTech ROUND 2026 and paired with ALCARE Co., Ltd.',
+    },
+    text: {
+      ja: 'AMEDの委託事業として、医療機器メーカーとスタートアップの協働を支援するアクセラレータープログラムです。アクセラレーター企業18社に対してスタートアップ121社がエントリーし、10組のペアリングが成立しました。12月から2月までの3か月間、アルケア株式会社のもとでアクセラレーションに取り組みます。',
+      en: 'MedTech ROUND is an accelerator program, commissioned by AMED, that pairs medical device manufacturers with startups. This year 121 startups applied to work with 18 accelerator companies, and 10 pairs were formed. From December through February, TOMOCLOUD will take part in a three-month acceleration program with ALCARE.',
+    },
+    url: 'https://med-tech-round.com/posts/news18',
+  },
+  {
     date: '2026-11-27',
     tagKey: 'award',
     tag: TAG.award,
