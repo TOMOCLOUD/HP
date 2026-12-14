@@ -79,8 +79,8 @@ export const newsItems: NewsItem[] = [
       en: 'TOMOCLOUD was selected for MedTech ROUND 2026 and paired with ALCARE Co., Ltd.',
     },
     text: {
-      ja: 'AMEDの委託事業として、医療機器メーカーとスタートアップの協働を支援するアクセラレータープログラムです。アクセラレーター企業18社に対してスタートアップ121社がエントリーし、10組のペアリングが成立しました。12月から2月までの3か月間、アルケア株式会社のもとでアクセラレーションに取り組みます。',
-      en: 'MedTech ROUND is an accelerator program, commissioned by AMED, that pairs medical device manufacturers with startups. This year 121 startups applied to work with 18 accelerator companies, and 10 pairs were formed. From December through February, TOMOCLOUD will take part in a three-month acceleration program with ALCARE.',
+      ja: '本プログラムは、AMEDの委託事業として医療機器メーカーとスタートアップの協働を支援するアクセラレータープログラムです。アクセラレーター企業18社に対してスタートアップ121社がエントリーし、10組のペアリングが成立しました。12月から2月までの3か月間、アルケア株式会社のもとでアクセラレーションに取り組みます。',
+      en: 'MedTech ROUND is an accelerator program, commissioned by AMED, that pairs medical device manufacturers with startups. For the 2026 program, 121 startups applied to work with 18 accelerator companies, and 10 pairs were formed. From December through February, TOMOCLOUD will take part in a three-month acceleration program with ALCARE.',
     },
     url: 'https://med-tech-round.com/posts/news18',
   },
