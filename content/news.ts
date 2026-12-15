@@ -71,6 +71,20 @@ const RESEARCH = { ja: '研究実績', en: 'Research record' };
 /** 新しい順。並びが崩れても表示側で date 降順に直す */
 export const newsItems: NewsItem[] = [
   {
+    date: '2026-12-11',
+    tagKey: 'adoption',
+    tag: TAG.selected,
+    title: {
+      ja: '「MedTech ROUND 2026」に採択され、アルケア株式会社とのペアリングが成立しました。',
+      en: 'TOMOCLOUD was selected for MedTech ROUND 2026 and paired with ALCARE Co., Ltd.',
+    },
+    text: {
+      ja: '本プログラムは、AMEDの委託事業として医療機器メーカーとスタートアップの協働を支援するアクセラレータープログラムです。アクセラレーター企業18社に対してスタートアップ121社がエントリーし、10組のペアリングが成立しました。12月から2月までの3か月間、アルケア株式会社のもとでアクセラレーションに取り組みます。',
+      en: 'MedTech ROUND is an accelerator program, commissioned by AMED, that pairs medical device manufacturers with startups. For the 2026 program, 121 startups applied to work with 18 accelerator companies, and 10 pairs were formed. From December through February, TOMOCLOUD will take part in a three-month acceleration program with ALCARE.',
+    },
+    url: 'https://med-tech-round.com/posts/news18',
+  },
+  {
     date: '2026-11-27',
     tagKey: 'award',
     tag: TAG.award,
@@ -99,8 +113,8 @@ export const newsItems: NewsItem[] = [
     tagKey: 'plain',
     tag: TAG.talk,
     title: {
-      ja: 'ジェトロ千葉・千葉市・千葉大学主催のウェビナー「Born Global Startup Seminar ―起業前から考えるグローバル市場への挑戦―」（11月27日、オンライン）に小川良磨CEOが登壇します。',
-      en: 'CEO Ryoma Ogawa will speak at the webinar "Born Global Startup Seminar: Taking on Global Markets from Before Founding" (November 27, online), co-hosted by JETRO Chiba, Chiba City, and Chiba University.',
+      ja: 'ジェトロ千葉・千葉市・千葉大学主催のウェビナー「Born Global Startup Seminar ―起業前から考えるグローバル市場への挑戦―」（11月27日、オンライン）に小川良磨CEOが登壇しました。',
+      en: 'CEO Ryoma Ogawa spoke at the webinar "Born Global Startup Seminar: Taking on Global Markets from Before Founding" (November 27, online), co-hosted by JETRO Chiba, Chiba City, and Chiba University.',
     },
     url: 'https://www.jetro.go.jp/events/chb/00d661e2c701ece5.html',
   },
@@ -109,8 +123,8 @@ export const newsItems: NewsItem[] = [
     tagKey: 'plain',
     tag: TAG.exhibit,
     title: {
-      ja: 'BioJapan 2026（10月7日〜9日、パシフィコ横浜）の千葉大学ブースに出展します。',
-      en: 'TOMOCLOUD will exhibit at the Chiba University booth at BioJapan 2026 (October 7–9, Pacifico Yokohama).',
+      ja: 'BioJapan 2026（10月7日〜9日、パシフィコ横浜）の千葉大学ブースに出展しました。',
+      en: 'TOMOCLOUD exhibited at the Chiba University booth at BioJapan 2026 (October 7–9, Pacifico Yokohama).',
     },
     url: 'https://jcd-expo.jp/jp/',
   },
