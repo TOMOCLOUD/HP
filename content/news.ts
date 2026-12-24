@@ -119,6 +119,21 @@ export const newsItems: NewsItem[] = [
     url: 'https://www.jetro.go.jp/events/chb/00d661e2c701ece5.html',
   },
   {
+    date: '2026-10-19',
+    tagKey: 'plain',
+    tag: TAG.update,
+    org: { ja: '日本IHE協会', en: 'IHE-Japan' },
+    title: {
+      ja: '日本IHE協会主催「IHE-J 2026 コネクタソン」（10月19日〜23日、東京都立産業貿易センター台東館）の放射線検査部門で、開発中の「LT Monitor Pro」が接続検証に合格しました。',
+      en: 'LT Monitor Pro, currently in development, passed interoperability testing in the Radiology domain at the IHE-J Connectathon 2026 (October 19–23, Tokyo Metropolitan Industrial Trade Center Taito), hosted by IHE-Japan.',
+    },
+    text: {
+      ja: 'コネクタソンは、医療情報システムや医療機器が標準規格（DICOM・HL7など）に沿って相互に接続できるかを、複数のベンダーが実機を持ち寄って検証する接続試験です。TOMOCLOUDは、統合プロファイルSWF（Scheduled Workflow）のAcquisition Modalityと、CT（Consistent Time）のTime Clientの2つで合格し、日本IHE協会が公表した結果一覧に掲載されました。病院の検査オーダーを受け取り、撮像した画像を画像保存システム（PACS）へ送るまでの流れを、他社のシステムと接続して確認しています。',
+      en: 'The Connectathon is a testing event where vendors bring their actual systems and verify that medical information systems and devices interoperate according to standards such as DICOM and HL7. TOMOCLOUD passed as an Acquisition Modality in the SWF (Scheduled Workflow) integration profile and as a Time Client in the CT (Consistent Time) profile, and is listed in the results published by IHE-Japan. The tests confirmed, against other vendors\' systems, the flow from receiving a hospital examination order to sending acquired images to a picture archiving and communication system (PACS).',
+    },
+    url: 'https://www.ihe-j.org/events/connectathon-2026/',
+  },
+  {
     date: '2026-10-07',
     tagKey: 'plain',
     tag: TAG.exhibit,
