@@ -131,7 +131,7 @@ export const newsItems: NewsItem[] = [
       ja: 'コネクタソンは、医療情報システムや医療機器が標準規格（DICOM・HL7など）に沿って相互に接続できるかを、複数のベンダーが実機を持ち寄って検証する接続試験です。TOMOCLOUDは、統合プロファイルSWF（Scheduled Workflow）のAcquisition Modalityと、CT（Consistent Time）のTime Clientの2つで合格し、日本IHE協会が公表した結果一覧に掲載されました。病院の検査オーダーを受け取り、撮像した画像を画像保存システム（PACS）へ送るまでの流れを、他社のシステムと接続して確認しています。',
       en: 'The Connectathon is a testing event where vendors bring their actual systems and verify that medical information systems and devices interoperate according to standards such as DICOM and HL7. TOMOCLOUD passed as an Acquisition Modality in the SWF (Scheduled Workflow) integration profile and as a Time Client in the CT (Consistent Time) profile, and is listed in the results published by IHE-Japan. The tests confirmed, against other vendors\' systems, the flow from receiving a hospital examination order to sending acquired images to a picture archiving and communication system (PACS).',
     },
-    url: 'https://www.ihe-j.org/events/connectathon-2026/',
+    url: 'https://www.ihe-j.org/file2/connectathon-2026/IHE-2026-ConnectathonResults-2026.12.21.pdf',
   },
   {
     date: '2026-10-07',
