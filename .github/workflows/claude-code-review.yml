@@ -23,11 +23,29 @@ env:
 
 jobs:
   # @claude メンションに応答（prompt なし = メンション応答モード自動判定）
+  #
+  # 公開リポジトリなので、投稿者がメンバーのときだけジョブを始める。
+  # 書き込み権限の確認は action 側でも行われ、ここはその手前の二重の対策。
+  # 投稿者の区分は、コメントのイベントでは comment、Issue のイベントでは issue にある
+  # （コメントのイベントの issue.author_association は Issue を立てた人の区分なので使わない）。
+  # action の allowed_non_write_users は設定しない。書き込み権限の確認を飛ばす設定のため
   claude-mention:
     if: |
-      (github.event_name == 'issue_comment' && contains(github.event.comment.body, '@claude')) ||
-      (github.event_name == 'pull_request_review_comment' && contains(github.event.comment.body, '@claude')) ||
-      (github.event_name == 'issues' && contains(github.event.issue.body, '@claude'))
+      (
+        (github.event_name == 'issue_comment' || github.event_name == 'pull_request_review_comment') &&
+        contains(github.event.comment.body, '@claude') &&
+        contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.comment.author_association)
+      ) || (
+        github.event_name == 'issues' &&
+        contains(github.event.issue.body, '@claude') &&
+        contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.issue.author_association)
+      )
+    # github_token と API キーを渡しているので、id-token は要らない
+    permissions:
+      contents: read
+      pull-requests: write # PR への返信
+      issues: write # Issue への返信
+      actions: read # CI の結果の参照
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
